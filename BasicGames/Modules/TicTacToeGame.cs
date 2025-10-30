@@ -1,7 +1,7 @@
 ﻿using System.Runtime.Versioning;
-using Games.Utils;
+using BasicGames.Utils;
 
-namespace Games.Modules
+namespace BasicGames.Modules
 {
     [SupportedOSPlatform("windows")]
     static class TicTacToeGame

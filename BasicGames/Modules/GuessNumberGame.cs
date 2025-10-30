@@ -1,7 +1,7 @@
 ﻿using System.Text;
-using Games.Utils;
+using BasicGames.Utils;
 
-namespace Games.Modules
+namespace BasicGames.Modules
 {
     static class GuessNumberGame
     {

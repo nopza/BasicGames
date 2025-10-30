@@ -1,8 +1,8 @@
 ﻿using System.Runtime.Versioning;
 using System.Text;
-using Games.Modules;
+using BasicGames.Modules;
 
-namespace Games
+namespace BasicGames
 {
     [SupportedOSPlatform("windows")]
     class Program

@@ -1,6 +1,6 @@
 ﻿using System.Text;
 
-namespace Games.Utils
+namespace BasicGames.Utils
 {
     public static class GameUtils
     {

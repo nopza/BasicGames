@@ -1,8 +1,8 @@
 ﻿using System.Runtime.Versioning;
-using Games.Utils; // make sure GameUtils.cs is in this namespace
+using BasicGames.Utils;
 using System.Text;
 
-namespace Games.Modules
+namespace BasicGames.Modules
 {
     [SupportedOSPlatform("windows")]
     static class SnakeGame
